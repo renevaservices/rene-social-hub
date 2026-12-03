@@ -1,0 +1,29 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rene-social-hub-owner-preview",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": [],
+  "workers_dev": true,
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "AUTO_WEEKLY_FACEBOOK_ENABLED": "false"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "rene-social-hub-owner-preview",
+      "database_id": "7c55b701-626a-4393-a8a0-a5a6ff2afb96"
+    }
+  ],
+  "previews": {
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_id": "7c55b701-626a-4393-a8a0-a5a6ff2afb96"
+      }
+    ]
+  }
+}
