@@ -5,6 +5,7 @@
   "compatibility_date": "2026-11-01",
   "compatibility_flags": [],
   "workers_dev": true,
+  "preview_urls": true,
   "ai": {
     "binding": "AI"
   },
@@ -19,9 +20,16 @@
     }
   ],
   "previews": {
+    "vars": {
+      "AUTO_WEEKLY_FACEBOOK_ENABLED": "false"
+    },
+    "ai": {
+      "binding": "AI"
+    },
     "d1_databases": [
       {
         "binding": "DB",
+        "database_name": "rene-social-hub-owner-preview",
         "database_id": "7c55b701-626a-4393-a8a0-a5a6ff2afb96"
       }
     ]
